@@ -1,0 +1,25 @@
+# Outline
+3DCloud is a system that will allow 3D printers to communicate with a central server for print setup and management. It will use SAML for authentication to allow integration within an existing login system and allow granular control over user rights so anyone can log in and start a print with ease.
+
+# Objectives
+- Remove the need to transfer files with SD cards, which break fast and are lost easily
+- Reduce wear and tear on machines by reducing the usage of the printer's user interface
+- Gather useful statistics on printer usage, runtime, failure rate, and more
+- Allow users to keep track of print progress
+- Notify users when a print fails and why
+
+# Expected Architecture
+Since the Makerspace's website [MakerRepo](https://makerepo.com) uses Ruby on Rails, this project will also use it to allow for easier maintenance in the future. It will therefore have a monolithic backend, which is ideal for the Makerspace's situation since we are not expecting the hundreds of thousands of concurrent users that would warrant the use of a more scalable/cloud-based stack. Since the server will eventually be storing files, it may be necessary to have an external storage solution in the cloud; this is already done by MakerRepo through AWS S3 so this project will follow that.
+
+This system will also rely on printers being able to connect to the Internet. The University of Ottawa's Makerspace currently owns mostly Ultimaker 2+ printers, which cannot connect to the Internet on their own. To solve this issue, we will be using Rapsberry Pis (or similar [single-board computers](https://en.wikipedia.org/wiki/Single-board_computer)) that will be connected to the printers via USB. These printers will run a client program to allow bidirectional communication between the central server and the printers. This client program most likely be written in a language like C# (compiled to bytecode) rather than Ruby (interpreted) to avoid performance bottlenecks (due to the relatively low power of single-board computers) while staying developer-friendly. I may also explore platforms such as [Balena](https://www.balena.io/) to make deployment and updates to these client devices easier.
+
+# Anticipated Risks
+The only anticipated risk related to this endeavour is that it may be difficult to convince people that this is better than using SD cards, which may seem easier and simpler to do. However, with an increasing number of laptops no longer having SD card slots and the ongoing costs of constantly having to replace SD cards and USB adapters for those cards, I believe this project is still worth the effort. To make things easier for the end user, we could also explore:
+- Creating a plugin for [Cura](https://ultimaker.com/software/ultimaker-cura), the intermediary software that converts 3D models into something the printer understands.
+- Integrating Cura's backend directly into the server, allowing users to simply upload the 3D model and convert it remotely with predefined profiles known to work well with the printers. This is expected to be a lot work and is a low-priority stretch goal.
+
+# Legal and Social Issues
+No legal or social issues are anticipated for the development and release of this product.
+
+# Initial Plans for Release
+For the initial releases, the server component of this project will be deployed on the same machine that hosts MakerRepo. The client will initially be deployed to a single Raspberry Pi and connected to a maximum of 4 printers for testing purposes.
