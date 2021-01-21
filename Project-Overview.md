@@ -9,6 +9,7 @@ Project tasks and issues will be managed through [ZenHub](https://www.zenhub.com
 - Gather useful statistics on printer usage, runtime, failure rate, and more
 - Allow users to keep track of print progress
 - Notify users when a print fails and why
+- Leave room for possible further hardware add-ons (e.g. LED to indicate printer status, filament runout detection, etc.)
 
 # Expected Architecture
 Since the Makerspace's website [MakerRepo](https://makerepo.com) uses Ruby on Rails, this project will also use it to allow for easier maintenance in the future. It will therefore have a monolithic backend, which is ideal for the Makerspace's situation since we are not expecting the hundreds of thousands of concurrent users that would warrant the use of a more scalable/cloud-based stack. Since the server will eventually be storing files, it may be necessary to have an external storage solution in the cloud; this is already done by MakerRepo through AWS S3 so this project will follow that.
