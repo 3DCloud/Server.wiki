@@ -11,6 +11,14 @@ Project tasks and issues will be managed through [ZenHub](https://www.zenhub.com
 - Notify users when a print fails and why
 - Support for possible further hardware add-ons (e.g. LED to indicate printer status, filament runout detection, etc.)
 
+# Criteria for Success
+- System is deployed and being used by Makerspace staff
+- New users are able to start a print through the website within a few minutes of first interacting with it.
+- Print quality is not affected by network activity.
+- Website displays live information about all printers (temperature, print status, uptime, any potential errors, etc.).
+- A single Raspberry Pi shall support up to 4 printers simultaneously.
+- Website takes less than 2 seconds to display on initial load.
+
 # Expected Architecture
 Since the Makerspace's website [MakerRepo](https://makerepo.com) uses Ruby on Rails, this project will also use it to allow for easier maintenance in the future. It will therefore have a monolithic backend, which is ideal for the Makerspace's situation since we are not expecting the hundreds of thousands of concurrent users that would warrant the use of a more scalable/cloud-based stack. Since the server will eventually be storing files, it may be necessary to have an external storage solution in the cloud; this is already done by MakerRepo through AWS S3 so this project will follow that.
 
