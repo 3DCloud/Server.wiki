@@ -8,7 +8,7 @@
 - Worked on planning and wrote some basic requirements/goals. More details will be added as the project is being worked on.
 - Will be meeting with client next week instead of this week since nothing in particular needs to be discussed as of yet.
 
-## Week of 2021-02-02
+## Week of 2021-02-01
 - Started some experimentation with client/server communication via WebSocket
   - Turns out WebSockets on their own are rather low-level and Rails communicates via WebSocket with an additional layer on top, so I have a little bit more work to do than expected
   - Communication is JSON based, so file transfers for prints will most likely end up being a REST endpoint
