@@ -12,3 +12,5 @@
 - Started some experimentation with client/server communication via WebSocket
   - Turns out WebSockets on their own are rather low-level and Rails communicates via WebSocket with an additional layer on top, so I have a little bit more work to do than expected
   - Communication is JSON based, so file transfers for prints will most likely end up being a REST endpoint
+- Experimented a bit with serial communication to 3D printers
+  - Turns out the "protocol" used to upload files to the printer's SD card is *very* slow, so that isn't a viable option &ndash; will have to stream G-code in real time instead
