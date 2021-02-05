@@ -1,7 +1,7 @@
 # Outline
 3DCloud is a system that will allow 3D printers to communicate with a central server for print setup and management. It will use SAML for authentication to allow integration within an existing login system and allow granular control over user rights so anyone can log in and start a print with ease.
 
-Project tasks and issues will be managed through [ZenHub](https://www.zenhub.com/), which is built on top of GitHub Issues. CI/CD will be done with GitHub actions.
+Project tasks, issues, and CI/CD will be done within GitHub for simplicity's sake.
 
 # Objectives
 - Remove the need to transfer files with SD cards, which break fast and are lost easily
