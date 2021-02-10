@@ -2,6 +2,8 @@
 - The server shall authenticate users using MakerRepo user accounts.
 - The server shall allow at least 8 clients to be connected at once.
 - The server shall respond to API queries in 200 ms or lower on average.
+- The server shall communicate with MakerRepo to verify in which space a user is currently signed into (if any).
+- The server shall deny requests to start a print if the current user is not signed into the Makerspace (via MakerRepo).
 
 ## Client
 - The client shall support a minimum of 4 connected printers at once while delivering at least 99.9% of G-code commands on time.
