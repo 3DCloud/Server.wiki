@@ -14,3 +14,6 @@
   - Communication is JSON based, so file transfers for prints will most likely end up being a REST endpoint
 - Experimented a bit with serial communication to 3D printers
   - Turns out the "protocol" used to upload files to the printer's SD card is *very* slow, so that isn't a viable option &ndash; will have to stream G-code in real time instead
+
+## Week of 2021-02-08
+- Worked on architecture and requirements
