@@ -18,6 +18,6 @@
 - The website shall have a quick start wizard to help new users learn how to use the website.
 - The website shall display printers' current state (connected, idle, printing).
 - The website shall display statistics when a printer is printing (elapsed time, estimated time remaining, temperature).
-- The website shall allow users to cancel their own prints
-- The website shall allow staff to cancel any ongoing print
-- The website shall have a text box to enter a cancellation reason when a staff member cancels another user's print
+- The website shall allow users to cancel their own prints.
+- The website shall allow staff to cancel any ongoing print.
+- The website shall have a text box to enter a cancellation reason when a staff member cancels another user's print.
