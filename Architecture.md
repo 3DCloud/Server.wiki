@@ -1,0 +1,1 @@
+![High-Level Architecture Diagram](https://i.imgur.com/YGc8yUI.png)
