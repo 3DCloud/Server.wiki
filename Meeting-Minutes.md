@@ -10,3 +10,13 @@
   - Mostly planning, some experimentation to make sure this project is viable
 - Discussed possibility of using different printers than the ones currently being used in the Makerspace (Ultimaker 2+)
   - Most likely possible, but might require some small changes here and there to ensure full compability
+
+## 2020-02-19
+- Discussed current progress
+  - Things are progressing a bit slower than expected, but no major problems have popped up so things are going well
+
+## 2020-03-05
+- Discussed current progress
+  - Printer/Client/Server communication is working well with no unexpected issues
+  - Will start work on database and backend shortly
+- Discussed how to get AWS S3 bucket payments set up
