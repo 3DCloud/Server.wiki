@@ -17,3 +17,22 @@
 
 ## Week of 2021-02-08
 - Worked on architecture and requirements
+- Continued work on ActionCableSharp
+
+## Week of 2021-02-15
+- Continued work on ActionCableSharp
+
+## Week of 2021-02-22
+- Finished up ActionCableSharp
+- Added tests for ActionCableSharp
+
+## Week of 2021-03-01
+- Started working on serial communication with printer
+
+## Week of 2021-03-08
+- Implemented checksum validation to commands sent over serial
+  - I noticed some problems when the USB cable connecting the client and the printer is too long or just unreliable, this should help mitigate those
+- Verified serial communication with printer is fast enough to actually print stuff
+
+## Week of 2021-03-15
+- Found out there's a special G-code command (M401) [implemented in Ultimaker's fork of Marlin](https://github.com/Ultimaker/Ultimaker2Marlin/blob/master/Marlin/Marlin_main.cpp#L138) that *seems* to abort the print immediately &ndash; will have to double-check with an actual machine. This doesn't affect (current) development, but is something to keep in mind.
