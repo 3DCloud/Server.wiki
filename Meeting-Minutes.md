@@ -20,3 +20,11 @@
   - Printer/Client/Server communication is working well with no unexpected issues
   - Will start work on database and backend shortly
 - Discussed how to get AWS S3 bucket payments set up
+
+## 2020-03-19
+
+## 2020-04-02
+- Discussed current progress
+- Discussed how print cancellations by staff should be handled
+  - There should be a way to select from a list of common cancellation reasons to make it easier ([#51](https://github.com/3DCloud/Server/issues/51)) as well as an "Other" for exceptions
+  - Potentially have the site open on a tablet close to the machines so prints can be canceled quickly and easily
