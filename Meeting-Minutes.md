@@ -19,9 +19,10 @@
 - Discussed current progress
   - Printer/Client/Server communication is working well with no unexpected issues
   - Will start work on database and backend shortly
-- Discussed how to get AWS S3 bucket payments set up
+- Discussed how to get AWS S3 bucket set up
 
 ## 2020-03-19
+- Discussed current progress
 
 ## 2020-04-02
 - Discussed current progress
