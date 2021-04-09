@@ -36,3 +36,18 @@
 
 ## Week of 2021-03-15
 - Found out there's a special G-code command (M401) [implemented in Ultimaker's fork of Marlin](https://github.com/Ultimaker/Ultimaker2Marlin/blob/master/Marlin/Marlin_main.cpp#L138) that *seems* to abort the print immediately &ndash; will have to double-check with an actual machine. This doesn't affect (current) development, but is something to keep in mind.
+
+## Week of 2021-03-22
+- Went to the Makerspace to verify compatibility with the Ultimaker 2+ machines
+  - M401 cancels queued movements but doesn't stop heating or other blocking operations; will need some other "abort immediately" system (simply disconnecting the printer and reconnecting immediately seems to work)
+  - Baudrate of 250,000 doesn't work with SerialPort/SerialPortStream out-of-the-box! Made some changes to SerialPortStream [available in this repo](https://github.com/3DCloud/SerialPortStream) so it works.
+
+## Week of 2021-03-29
+- Started work on a prototype
+  - Mostly client/server work
+  - Set up base database schema
+
+## Week of 2021-03-05
+- Started work on the website
+  - Client/printer management
+  - Basic printer control panel with commands and current state (temperatures)
