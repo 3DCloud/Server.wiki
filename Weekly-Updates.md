@@ -52,3 +52,8 @@
 - Started work on the website
   - Client/printer management
   - Basic printer control panel with commands and current state (temperatures)
+
+## Summer 2021
+*Updates will only be inserted when significant*
+
+## Fall 2021
